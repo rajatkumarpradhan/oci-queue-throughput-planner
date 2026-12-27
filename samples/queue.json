@@ -1,0 +1,11 @@
+{
+  "name": "order-events",
+  "arrival_per_second": 42.0,
+  "consumers": 4,
+  "batch_size": 10,
+  "setup_seconds": 0.4,
+  "per_message_seconds": 0.05,
+  "retry_pct": 6,
+  "visibility_seconds": 30,
+  "retention_seconds": 345600
+}
